@@ -18,7 +18,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/sinayokotech/flash-log-doctor"
+Homepage = "https://github.com/BanzoWorld/flash-log-doctor"
 
 [project.scripts]
 flash-log-doctor = "flash_log_doctor.cli:main"
